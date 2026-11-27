@@ -30,3 +30,9 @@ _Nothing recorded yet._
 | MP-T7 | 2026-11-19 | fix | closed | Steer mode did nothing because the gaze estimate is not accurate to a puck's width: anchor steer to the puck (measure and remove the standing gaze offset, fast during the start hold, slow in play), widen the steer zone, send the tracker a hint at the puck, and make the fixation filter's threshold follow the measured noise so small eye shifts register | 67e8725 |
 | MP-T8 | 2026-11-20 | fix | closed | core.test.ts: corner collision deflects the puck the wrong way along x (found by /tests) | test/core.test.ts > collisions > deflects off a corner along the line from the corner to the puck |
 | MP-T9 | 2026-11-22 | docs | closed | 2026-11-22 morning | — |
+| MP-T10 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt; real bugs get their own tickets |
+| MP-T11 | 2026-11-27 | feature | open | MindPuck.Web, the canonical version, is ready for and passes a real person playing with their own camera | — |
+| MP-T12 | 2026-11-27 | feature | open | The real-camera path works end to end before the owner spends time on it | — |
+| MP-T13 | 2026-11-27 | feature | open | A short guide for the owner's real-camera session and where its evidence goes | — |
+| MP-T14 | 2026-11-27 | chore | open | Serve the game from the Webcam bridge (npm start) and drive /play/ in headless Chrome with --use-fake-device-for-media-stream --use-file-for-fake-video-capture on a recorded face clip: 'Use this camera', nine-dot calibration completes, gaze moves the puck in magnetic, steer and repulsor; fix whatever breaks | — |
+| MP-T15 | 2026-11-27 | docs | open | docs/REAL-EYE-CHECK.md: the owner's steps for MS-1's signoff (this camera, then a phone; calibrate, gaze-lab accuracy report, win a level in each scheme) and where to record the accuracy figure as the signoff evidence; link it from the README | — |
