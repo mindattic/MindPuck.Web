@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "name": "MindPuck",
+  "kind": "game",
+  "tagline": "Move the puck into the goal with your eyes.",
+  "summary": "An air-hockey puzzle you play by looking. Your webcam, or your phone's camera, follows your gaze, and the puck answers: pulled toward it, steered by it, or pushed away from it.",
+  "pitchTitle": "A game you play with a glance",
+  "pitch": [
+    "MindPuck puts an air-hockey puck on a table full of obstacles and asks you to bring it to rest on the amber pad without touching a key. Where you look is the controller.",
+    "Three control schemes change how your gaze moves the puck, and **F1** flips between them at any time. Magnetic pulls the puck toward your gaze; Steer nudges it toward whichever edge you look at; Repulsor turns your gaze into a reverse black hole that shoves the puck away, harder the closer you look.",
+    "This is the canonical web version, drawn with three.js and tracking your eyes through MindAttic.Webcam. No camera? A mouse or a finger stands in for your eyes, so anyone can play."
+  ],
+  "audience": [
+    { "title": "Players who want something new", "text": "A puzzle you steer with your eyes, with a par time for every level to beat." },
+    { "title": "Eye-tracking and accessibility tinkerers", "text": "A real, playable test bed for webcam gaze tracking with nine-dot calibration." },
+    { "title": "Game developers", "text": "Clean TypeScript: rules, physics, level generator and solver live in a core with no browser dependency." }
+  ],
+  "features": [
+    { "title": "Three ways to move", "text": "Magnetic, Steer and Repulsor schemes, switchable with **F1** mid-level. The active one is always named at the bottom of the screen." },
+    { "title": "Any camera, or none", "text": "Use the computer's webcam, the camera of a phone propped by the screen, or the mouse or a finger as the gaze point." },
+    { "title": "Phone as eye tracker", "text": "The phone watches your eyes over the same Wi-Fi while you look at the big screen, then a quick calibration lines them up." },
+    { "title": "Every level is proven winnable", "text": "Levels are generated from a seed and played by a solver before you see them. If it cannot win in all three schemes, the level is thrown away." },
+    { "title": "A solver with human eyes", "text": "The solver steers with a simulated gaze point that wobbles and lags like a real tracker, and its time becomes the par in the corner." },
+    { "title": "Real puck physics", "text": "The puck glides like it is on an air-hockey table and bounces off everything on its way to the pad." },
+    { "title": "Show me", "text": "Stuck? Press **B** and the solver plays the level for you, showing where it looks." },
+    { "title": "Shareable runs", "text": "Seed and level are remembered between visits; add `?seed=1234&level=5` to the address to share or replay a run." }
+  ],
+  "stepsTitle": "From camera to goal",
+  "steps": [
+    { "title": "Pick a camera", "text": "Choose this computer's webcam, your phone, or the pointer from the title card." },
+    { "title": "Calibrate", "text": "Look at each of nine dots until it fills. **C** recalibrates any time." },
+    { "title": "Play with your eyes", "text": "Lead the puck around obstacles in the scheme you like best." },
+    { "title": "Beat par", "text": "Bring it to rest on the amber pad faster than the solver did." }
+  ],
+  "quickstart": {
+    "title": "Play it locally",
+    "text": "Check out MindAttic.Webcam beside this repo, then build both. `npm start` serves the game from the Webcam bridge and opens it in your browser.",
+    "lang": "powershell",
+    "code": "cd MindAttic.Webcam\nnpm install\nnpm run build\ncd ..\\MindPuck.Web\nnpm install\nnpm start\n# opens http://localhost:8787/play/"
+  },
+  "stack": ["TypeScript", "three.js", "Vite", "MediaPipe gaze via MindAttic.Webcam"],
+  "ecosystem": {
+    "text": [
+      "MindPuck is the showcase game for MindAttic.Webcam, the family's webcam and phone-camera gaze tracking library. The web version is the original: its rules, physics numbers and level generator are what the Unity and Unreal ports copy exactly."
+    ],
+    "related": [
+      { "name": "MindAttic.Webcam", "text": "The gaze tracking library and bridge" },
+      { "name": "MindPuck.Unity", "text": "The same game, ported to Unity" },
+      { "name": "MindPuck.Unreal", "text": "The same game, ported to Unreal" }
+    ]
+  },
+  "status": {
+    "stage": "Verification",
+    "headline": "Built and tested; waiting on real eyes",
+    "text": "All three schemes, solver-proven levels and every automated check are green. What remains is the moment that matters: a real person moving the puck to the goal with their own camera in all three schemes.",
+    "milestone": "MindPuck real-eye verification, shared with MindAttic.Webcam and the Unity and Unreal ports."
+  },
+  "callToAction": "Look. Aim. Score."
+}
