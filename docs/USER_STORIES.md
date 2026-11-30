@@ -36,3 +36,9 @@ _Nothing recorded yet._
 | MP-T13 | 2026-11-27 | feature | open | A short guide for the owner's real-camera session and where its evidence goes | — |
 | MP-T14 | 2026-11-27 | chore | open | Serve the game from the Webcam bridge (npm start) and drive /play/ in headless Chrome with --use-fake-device-for-media-stream --use-file-for-fake-video-capture on a recorded face clip: 'Use this camera', nine-dot calibration completes, gaze moves the puck in magnetic, steer and repulsor; fix whatever breaks | — |
 | MP-T15 | 2026-11-27 | docs | open | docs/REAL-EYE-CHECK.md: the owner's steps for MS-1's signoff (this camera, then a phone; calibrate, gaze-lab accuracy report, win a level in each scheme) and where to record the accuracy figure as the signoff evidence; link it from the README | — |
+| MP-T16 | 2026-11-29 | feature | wont-do | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | duplicate of MP-T17 |
+| MP-T17 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | fe82d40 |
+| MP-T18 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| MP-T19 | 2026-11-30 | feature | closed | The gaze-driven air-hockey puzzle: solver-proven levels, three control schemes, camera, phone or pointer input | built: MP-T2..T7 |
+| MP-T20 | 2026-11-30 | feature | closed | Polygon collisions, drag, procedural levels proven winnable by the solver bot, three.js table, camera/phone/pointer input | built: 87b9097 (MP-T2) |
+| MP-T21 | 2026-11-30 | feature | closed | Magnetic, steer (anchored to the puck) and repulsor, stepped with F1; calibration over the play window | built: 8f6aadc, 9bf0504, 67e8725, e28d3e8 |

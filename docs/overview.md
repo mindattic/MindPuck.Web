@@ -97,3 +97,7 @@ level  9  cup   obstacles 11  par   7.0s  candidates  1  reruns won 5/5  2 ms
 - `npm run build` typechecks and builds to `dist/`.
 - `npm test` runs the unit tests (vitest) for the physics, collisions, route finding, level
   generation and the solver.
+
+## Scope
+
+The complete product, every epic, feature and story built or still to build, is written down in [SPEC.md](SPEC.md); the current finish line is [RELEASE.md](RELEASE.md).
