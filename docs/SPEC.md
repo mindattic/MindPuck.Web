@@ -10,6 +10,7 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+A **product** in `docs/ECOSYSTEM.md` (Games): the canonical MindPuck, played with the face through the platform's webcam library.
 MindPuck moves an air-hockey puck into the goal with your eyes. The table holds obstacles; where you look pushes,
 pulls or steers the puck, tracked through an ordinary webcam, a phone camera, or the pointer with no camera. Every
 level is generated from a seed and proven winnable by a solver bot in every control scheme before you see it. This
@@ -70,6 +71,7 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 - Rules change here first; the ports mirror the core file for file (MP-LAW-3). Fixed 1/120 s physics step.
 
 ## 6. Interfaces and dependencies
+- Platform repos used, by concern (`docs/ECOSYSTEM.md` §2.1): browser, media, voice, face: MindAttic.Webcam (face and gaze landmarks).
 - Uses: MindAttic.Webcam (`EyeTracker`, `RemoteGazeSource`, `MouseGazeSource`, the bridge that serves `/play/`),
   three.js.
 - Used by: MindPuck.Unity and MindPuck.Unreal, which port its core.
@@ -83,3 +85,4 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from README, BIBLE, DESIGN, RELEASE, code and the ticket history | MAT-T382 |
+| 2026-11-30 | MAT-T462 source-to-sea pass: 0 renamed (renamed to capabilities (features named for an install path or an activity), summaries stripped of paths, scripts and class names), 0 buckets dissolved, 1 requires added (0 cross-repo to the Unity platform kits), 0 platform re-points (the game already uses the owner kits; links make the order explicit) | MAT-T473 |
