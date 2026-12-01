@@ -11,6 +11,7 @@
     "preview": "vite preview",
     "start": "npm run build && node ../MindAttic.Webcam/bridge/server.mjs --mount /play=dist --open-path /play/",
     "levels": "node tools/levels.mjs",
+    "smoke": "node tools/smoke-camera.mjs",
     "test": "vitest run"
   },
   "dependencies": {

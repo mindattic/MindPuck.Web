@@ -61,10 +61,11 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
   `index.html`, `src/style.css`. Evidence: `87b9097`, `8f6aadc`, `9bf0504`, `67e8725`, `e28d3e8`.
 
 ### E2. Real-eye play on the web — MP-T11 — MS-1
-#### F2.1 Pre-signoff smoke — MP-T12 — MS-1
-- **S2.1.1 Fake-camera smoke of /play/** — MP-T14 — MS-1 (task)
+#### F2.1 Pre-signoff smoke — MP-T12 — built
+- **S2.1.1 Fake-camera smoke of /play/** — MP-T14 — built (task)
   As the owner, I want `/play/` driven in headless Chrome on a recorded face clip through calibration and all three
-  schemes, with anything broken fixed, so that my real-camera session is not wasted.
+  schemes, with anything broken fixed, so that my real-camera session is not wasted. Evidence: `npm run smoke`,
+  all 8 steps passed (tools/smoke-camera.mjs).
 #### F2.2 Owner real-eye check — MP-T13 — MS-1
 - **S2.2.1 Real-eye check guide** — MP-T15 — MS-1 (task, after MP-T14)
   As the owner, I want `docs/REAL-EYE-CHECK.md` with the steps (webcam, then phone; calibrate; gaze-lab accuracy;

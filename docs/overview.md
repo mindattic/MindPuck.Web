@@ -97,6 +97,11 @@ level  9  cup   obstacles 11  par   7.0s  candidates  1  reruns won 5/5  2 ms
 - `npm run build` typechecks and builds to `dist/`.
 - `npm test` runs the unit tests (vitest) for the physics, collisions, route finding, level
   generation and the solver.
+- `npm run smoke`, with `npm start` running in another window, drives `/play/` in headless Chrome
+  with a recorded face clip as the webcam: "Use this camera", the nine-dot calibration, then each
+  control scheme, checking the puck moves. It proves the camera path, not the accuracy (that is
+  [REAL-EYE-CHECK.md](REAL-EYE-CHECK.md)). It needs Chrome and ffmpeg, and makes its clip from
+  MindAttic.Avatar's portrait (`--clip <file.mjpeg>` uses your own).
 
 ## Scope
 

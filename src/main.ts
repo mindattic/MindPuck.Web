@@ -443,6 +443,30 @@ loadLevel();
 resize();
 requestAnimationFrame(frame);
 
+// For automated checks (tools/smoke-camera.mjs): ?probe=1 exposes a read-only view of the game.
+if (query.has('probe')) {
+  Object.assign(globalThis, {
+    mindpuck: {
+      get puck(): Vec {
+        return { x: sim.pos.x, y: sim.pos.y };
+      },
+      get mode(): GazeMode {
+        return mode;
+      },
+      get won(): boolean {
+        return sim.won;
+      },
+      get gaze(): GazeSample | null {
+        return latest;
+      },
+      /** Where the player's gaze is on the table, in table units, or null when it is not tracked. */
+      get gazeOnTable(): Vec | null {
+        return playerGaze(performance.now());
+      },
+    },
+  });
+}
+
 // For development and automated checks: ?auto=mouse|camera|phone skips the menu, ?bot=1 starts the solver.
 if (query.has('auto')) await choose(query.get('auto') as SourceKind);
 if (query.has('bot')) toggleBot();
