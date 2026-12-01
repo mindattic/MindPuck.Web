@@ -46,13 +46,17 @@ npm start
 `npm start` builds the game and serves it from the Webcam bridge, then opens
 `http://localhost:8787/play/`. You should see the title card with three ways to play:
 
-- **Use this camera**: asks for the webcam, then runs a nine-dot calibration. Look at each dot
-  until it fills.
+- **Use this camera**: asks for the webcam, then runs a nine-dot calibration. Press Space (or
+  click) to begin, look at each dot until it fills, then follow the moving dot.
 - **Use my phone**: the phone's camera watches your eyes while you look at this screen. The status
   line at the bottom shows the address to open on the phone (same Wi-Fi; accept the certificate
   warning once). Prop the phone at the bottom or top of the screen, facing you, start its camera,
   then press **C** here to calibrate.
 - **Use the pointer**: no camera. The mouse or your finger is the gaze point.
+
+To check that real eye tracking is good enough (the MS-1 sign-off), follow
+[REAL-EYE-CHECK.md](REAL-EYE-CHECK.md): webcam, then phone, the gaze lab's accuracy report, and a
+level won in each scheme.
 
 For development with live reload, `npm run dev` serves the game alone on `http://localhost:5183`.
 The webcam and pointer work there. For a phone, run the bridge as well

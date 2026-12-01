@@ -66,10 +66,15 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
   As the owner, I want `/play/` driven in headless Chrome on a recorded face clip through calibration and all three
   schemes, with anything broken fixed, so that my real-camera session is not wasted. Evidence: `npm run smoke`,
   all 8 steps passed (tools/smoke-camera.mjs).
-#### F2.2 Owner real-eye check — MP-T13 — MS-1
-- **S2.2.1 Real-eye check guide** — MP-T15 — MS-1 (task, after MP-T14)
+#### F2.2 Owner real-eye check — MP-T13 — built
+- **S2.2.1 Real-eye check guide** — MP-T15 — built (task, after MP-T14)
   As the owner, I want `docs/REAL-EYE-CHECK.md` with the steps (webcam, then phone; calibrate; gaze-lab accuracy;
   win a level in each scheme) and where to record the accuracy figure, so that MS-1's sign-off has evidence.
+  Evidence: docs/REAL-EYE-CHECK.md, linked from docs/overview.md (the README is a generated pointer).
+#### E2 membrane
+- **S2.0 Real-eye play, joined** — MP-T23 — MS-1 (owner)
+  As the owner, I want to follow the guide on the path the smoke proved and record the accuracy figure, so that MS-1
+  is signed off on a real camera.
 
 ## 5. Non-functional requirements
 - The core is pure: `src/core` has no browser, DOM or three.js dependency (MP-LAW-1).
@@ -93,3 +98,4 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 | 2026-11-30 | Specification written from README, BIBLE, DESIGN, RELEASE, code and the ticket history | MAT-T382 |
 | 2026-11-30 | MAT-T462 single-source pass: 0 renamed (renamed to capabilities (features named for an install path or an activity), summaries stripped of paths, scripts and class names), 0 buckets dissolved, 1 requires added (0 cross-repo to the Unity platform kits), 0 platform re-points (the game already uses the owner kits; links make the order explicit) | MAT-T473 |
 | 2026-12-01 | Build-up comb: the game shell recorded as E1's built membrane (S1.0, MP-T22); no scope change | MAT-T484 |
+| 2026-12-01 | Build-up membranes: E2's membrane, the owner's real-camera run joining the smoke and the guide (S2.0, MP-T23) | MAT-T484 |
