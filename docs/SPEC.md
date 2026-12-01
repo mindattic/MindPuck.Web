@@ -54,6 +54,11 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
   accuracy. Evidence: `67e8725`.
 - **S1.2.4 Calibrate over the play window** — MP-T4 — built
   As a player, I want calibration targets to cover the window I play in, not fullscreen. Evidence: `e28d3e8`.
+#### E1 membrane
+- **S1.0 The game shell (built membrane)** — MP-T22 — built
+  As a player, I want one page that joins the table, levels and solver (F1.1) with the three schemes and calibration
+  (F1.2) and the webcam, phone or pointer gaze source, so that choosing an input starts play. `src/main.ts`,
+  `index.html`, `src/style.css`. Evidence: `87b9097`, `8f6aadc`, `9bf0504`, `67e8725`, `e28d3e8`.
 
 ### E2. Real-eye play on the web — MP-T11 — MS-1
 #### F2.1 Pre-signoff smoke — MP-T12 — MS-1
@@ -86,3 +91,4 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 |---|---|---|
 | 2026-11-30 | Specification written from README, BIBLE, DESIGN, RELEASE, code and the ticket history | MAT-T382 |
 | 2026-11-30 | MAT-T462 single-source pass: 0 renamed (renamed to capabilities (features named for an install path or an activity), summaries stripped of paths, scripts and class names), 0 buckets dissolved, 1 requires added (0 cross-repo to the Unity platform kits), 0 platform re-points (the game already uses the owner kits; links make the order explicit) | MAT-T473 |
+| 2026-12-01 | Build-up comb: the game shell recorded as E1's built membrane (S1.0, MP-T22); no scope change | MAT-T484 |
