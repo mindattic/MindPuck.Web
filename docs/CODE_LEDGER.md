@@ -5,7 +5,7 @@ Every tracked source file and the ticket in this repo's tree that accounts for i
 `tickets ledger MindPuck.Web`. Rows marked `assigned`
 are written by agents and kept on regeneration; a folder row (ending in `/`) covers every file under it.
 
-**Accounted: 16 of 16 files (100%).** Unseated: 0. Unaccounted: 0.
+**Accounted: 17 of 17 files (100%).** Unseated: 0. Unaccounted: 0.
 
 ## Assigned
 
@@ -41,4 +41,5 @@ are written by agents and kept on regeneration; a folder row (ending in `/`) cov
 | `src/style.css` | accounted | MP-T22 | assigned |  |
 | `test/core.test.ts` | accounted | MP-T19 | assigned |  |
 | `tools/levels.mjs` | accounted | MP-T2 | assigned |  |
+| `tools/smoke-camera.mjs` | accounted | MP-T14 | history | MP-T14 |
 | `vite.config.ts` | accounted | MP-T2 | history | MP-T2 |
