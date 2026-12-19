@@ -24,6 +24,8 @@ import { TableRenderer } from './game/renderer.js';
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 const query = new URLSearchParams(location.search);
 const params = DEFAULT_PARAMS;
+/** ?tour: the hands-free demo the MindAttic TourGroup plays (MP-T24). */
+const touring = query.has('tour');
 
 // ---------- run state: which seed and level, kept between visits ----------
 const SAVE_KEY = 'mindpuck.run';
@@ -39,6 +41,7 @@ function loadRun(): { seed: number; index: number } {
 }
 const run = loadRun();
 function saveRun(): void {
+  if (touring) return; // A tour never overwrites the visitor's own run.
   try {
     localStorage.setItem(SAVE_KEY, JSON.stringify(run));
   } catch {
@@ -56,6 +59,7 @@ try {
   // Storage is optional.
 }
 if (GAZE_MODES.includes(query.get('mode') as GazeMode)) mode = query.get('mode') as GazeMode;
+else if (touring) mode = 'attract';
 const newBot = () => new SolverBot(level, params, { ...DEFAULT_BOT, mode });
 const parOf = () => (mode === 'attract' ? level.parAttract : mode === 'steer' ? level.parSteer : level.par);
 const MODE_NAME: Record<GazeMode, string> = { attract: 'Magnetic', steer: 'Steer', repel: 'Repulsor' };
@@ -125,7 +129,7 @@ function showMode(): void {
 function toggleMode(): void {
   mode = GAZE_MODES[(GAZE_MODES.indexOf(mode) + 1) % GAZE_MODES.length];
   try {
-    localStorage.setItem(MODE_KEY, mode);
+    if (!touring) localStorage.setItem(MODE_KEY, mode);
   } catch {
     // Storage is optional.
   }
@@ -145,9 +149,14 @@ function restart(): void {
   $('banner').hidden = true;
 }
 
+/** Levels finished in this tour; every TOUR_LEVELS_PER_MODE of them the tour moves to the next gaze mode. */
+let tourLevels = 0;
+const TOUR_LEVELS_PER_MODE = 2;
+
 function nextLevel(): void {
   run.index++;
   loadLevel();
+  if (touring && ++tourLevels % TOUR_LEVELS_PER_MODE === 0) toggleMode();
 }
 
 function toggleBot(): void {
@@ -468,5 +477,6 @@ if (query.has('probe')) {
 }
 
 // For development and automated checks: ?auto=mouse|camera|phone skips the menu, ?bot=1 starts the solver.
-if (query.has('auto')) await choose(query.get('auto') as SourceKind);
-if (query.has('bot')) toggleBot();
+// ?tour does both (pointer, solver) and starts in Magnetic mode unless ?mode says otherwise.
+if (query.has('auto') || touring) await choose(touring ? 'mouse' : (query.get('auto') as SourceKind));
+if (query.has('bot') || touring) toggleBot();
