@@ -2,7 +2,7 @@
 # MindPuck.Web
 
 <!-- mindattic:showcase -->
-**[&#9654; Watch the tour and see screenshots on mindattic.com](https://mindattic.com/projects/mindpuck-web/)**
+[![MindPuck.Web tour](https://mindattic.com/projects/mindpuck-web/shots/mindpuck-web-shot-00.jpg)](https://mindattic.com/projects/mindpuck-web/)
 <!-- /mindattic:showcase -->
 
 Move the puck into the goal by looking where you don't want it to go: a gaze-repulsion air-hockey puzzle (three.js)
